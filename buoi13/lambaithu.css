@@ -1,0 +1,89 @@
+.logo-img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 4px;
+}
+.carousel-banner-img {
+    height: 360px;
+    object-fit: cover;
+  }
+  
+  @media (max-width: 767.98px) {
+    .carousel-banner-img {
+      height: 220px;
+    }
+  }
+  .card-img-mon {
+    height: 185px;
+    object-fit: cover;
+  }
+  
+  .author-line {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 0.25rem;
+  }
+  
+  .story-meta {
+    font-size: 0.85rem;
+    color: #495057;
+    margin-bottom: 0.75rem;
+  }
+  /* ===== FOOTER ===== */
+.site-footer {
+    border-top-color: #dee2e6;
+}
+
+.footer-brand {
+    color: #212529;
+}
+
+.footer-logo {
+    height: 36px;
+    width: auto;
+    object-fit: contain;
+}
+
+.footer-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 0.75rem;
+}
+
+.footer-link {
+    color: #6c757d;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #dc3545;
+    transform: translateX(3px);
+}
+
+.footer-copy {
+    color: #6c757d;
+}
+/* Đồng bộ logo footer với header */
+.footer-logo-wrap {
+    color: #212529;
+}
+
+.footer-logo-img {
+    width: auto;
+    height: 44px; /* chỉnh khớp với .logo-img ở header nếu cần */
+    object-fit: contain;
+}
+
+.footer-brand-text {
+    font-size: 1rem;
+    letter-spacing: 0.3px;
+}
+
+
+  
+  
+  

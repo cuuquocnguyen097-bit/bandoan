@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồ Uống - Ẩm Thực TP.HCM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="lambaithu.css">
+</head>
+<body id="trang-chu">
+    <div class="container-fluid py-4 px-4 bg-primary text-white">
+        <header class="container">
+            <div class="logo d-flex align-items-center gap-3">
+                <img src="../gemini-svg (1).svg" alt="Logo Ẩm Thực TP.HCM" class="logo-img">
+                <h1 class="h2 mb-0 fw-bold">ẨM THỰC TP.HCM</h1>
+            </div>
+        </header>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html#trang-chu">
+                <i class="bi bi-egg-fried text-warning"></i>
+                <span>Ẩm Thực Việt</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavbar"
+                aria-controls="collapsibleNavbar"
+                aria-expanded="false"
+                aria-label="Mở menu"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#trang-chu"><i class="bi bi-house me-1"></i>Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#mon-an"><i class="bi bi-cup-hot me-1"></i>Món ăn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="douong.html"><i class="bi bi-cup-straw me-1"></i>Đồ uống</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid me-1"></i>Danh mục
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="index.html#all">Tất cả</a></li>
+                            <li><a class="dropdown-item" href="index.html#mon-nuoc">Món nước</a></li>
+                            <li><a class="dropdown-item" href="index.html#mon-com">Món cơm</a></li>
+                            <li><a class="dropdown-item" href="index.html#mon-cuon">Món cuốn</a></li>
+                            <li><a class="dropdown-item" href="index.html#trang-mieng">Tráng miệng</a></li>
+                            <li><a class="dropdown-item active" href="douong.html">Đồ uống</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lien-he"><i class="bi bi-geo-alt me-1"></i>Liên hệ</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex mt-2 mt-lg-0" action="timkiem.html" method="get">
+                    <input class="form-control me-2" type="search" name="q" placeholder="Tìm đồ uống...">
+                    <button class="btn btn-danger" type="submit"><i class="bi bi-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+          <section id="khuyen-mai" class="container mt-4">
+  <div class="p-4 rounded-3 text-white shadow-sm d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3"
+       style="background: linear-gradient(135deg, #dc3545, #fd7e14);">
+    <div>
+      <span class="badge bg-warning text-dark mb-2">
+        <i class="bi bi-fire me-1"></i>Ưu đãi hôm nay
+      </span>
+      <h2 class="h4 fw-bold mb-1">Giảm 20% cho đơn đặt món đầu tiên</h2>
+      <p class="mb-0 small">
+        Áp dụng cho các món nước, món cơm và đồ uống. Nhập mã:
+        <strong class="bg-white text-danger px-2 py-1 rounded">AMTHUC20</strong>
+      </p>
+    </div>
+    <a href="#bestSellerList" class="btn btn-light text-danger fw-bold flex-shrink-0">
+      Xem món ưu đãi
+    </a>
+  </div>
+</section>
+
+    <main class="container mt-4">
+        <h2 class="section-title mb-3 text-center">Đồ Uống Đặc Trưng TP.HCM</h2>
+
+        <div class="row g-3" id="drinkList">
+            <!-- d1 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h19.webp" alt="Cà Phê Sữa Đá">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-dark">Cà phê</span></div>
+                        <h3 class="card-title h5">Cà Phê Sữa Đá</h3>
+                        <p class="author-line">Khu vực: Toàn TP.HCM</p>
+                        <div class="story-meta">Phục vụ: Cả ngày</div>
+                        <a href="chitiet-caphesuada.html" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d2 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h20.webp" alt="Bạc Xỉu Đá">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-dark">Cà phê</span></div>
+                        <h3 class="card-title h5">Bạc Xỉu Đá</h3>
+                        <p class="author-line">Khu vực: Quận 5</p>
+                        <div class="story-meta">Phục vụ: Sáng - Tối</div>
+                        <a href="chitiet.html?id=d2" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d3 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h21.webp" alt="Trà Đào Cam Sả">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-success">Trà &amp; Thảo mộc</span></div>
+                        <h3 class="card-title h5">Trà Đào Cam Sả</h3>
+                        <p class="author-line">Khu vực: Quận 1</p>
+                        <div class="story-meta">Phục vụ: Cả ngày</div>
+                        <a href="chitiet.html?id=d3" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d4 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h22.webp" alt="Sâm Bí Đao Hạt Chia">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-success">Trà &amp; Thảo mộc</span></div>
+                        <h3 class="card-title h5">Sâm Bí Đao Hạt Chia</h3>
+                        <p class="author-line">Khu vực: Quận 10</p>
+                        <div class="story-meta">Phục vụ: Trưa - Tối</div>
+                        <a href="chitiet.html?id=d4" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d5 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h23.webp" alt="Rau Má Đậu Xanh">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-info text-dark">Giải khát</span></div>
+                        <h3 class="card-title h5">Rau Má Đậu Xanh</h3>
+                        <p class="author-line">Khu vực: Quận 3</p>
+                        <div class="story-meta">Phục vụ: Cả ngày</div>
+                        <a href="chitiet.html?id=d5" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d6 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h24.webp" alt="Nước Mía Tắc">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-info text-dark">Giải khát</span></div>
+                        <h3 class="card-title h5">Nước Mía Tắc</h3>
+                        <p class="author-line">Khu vực: Toàn TP.HCM</p>
+                        <div class="story-meta">Phục vụ: Trưa - Tối</div>
+                        <a href="chitiet.html?id=d6" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d7 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h25.webp" alt="Sữa Đậu Nành Nóng/Đá">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-info text-dark">Giải khát</span></div>
+                        <h3 class="card-title h5">Sữa Đậu Nành Nóng/Đá</h3>
+                        <p class="author-line">Khu vực: Quận 5</p>
+                        <div class="story-meta">Phục vụ: Chiều - Đêm</div>
+                        <a href="chitiet.html?id=d7" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- d8 -->
+            <div class="col-12 col-sm-6 col-md-3 card-item">
+                <div class="card w-100 h-100 shadow-sm">
+                    <img class="card-img-top card-img-mon" src="../h26.webp" alt="Cà Phê Muối">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-dark">Cà phê</span></div>
+                        <h3 class="card-title h5">Cà Phê Muối</h3>
+                        <p class="author-line">Khu vực: Quận 1</p>
+                        <div class="story-meta">Phục vụ: Sáng - Tối</div>
+                        <a href="chitiet.html?id=d8" class="btn btn-danger btn-sm mt-auto">Chi tiết đồ uống</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section id="tin-tuc" class="container mt-5 mb-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="h4 fw-bold mb-0">
+      <i class="bi bi-newspaper text-danger me-2"></i>Tin tức nổi bật
+    </h2>
+    <a href="#" class="text-danger text-decoration-none small fw-semibold">
+      Xem tất cả <i class="bi bi-chevron-right"></i>
+    </a>
+  </div>
+
+         <div class="row g-3">
+    <!-- Tin 1 -->
+    <div class="col-12 col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="../t1.jpg" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Lễ hội ẩm thực đường phố TP.HCM">
+        <div class="card-body d-flex flex-column">
+          <div class="small text-muted mb-2">
+            <i class="bi bi-calendar3 me-1"></i>28/12/2026
+            <span class="badge bg-danger ms-2">Sự kiện</span>
+          </div>
+          <h3 class="h6 card-title fw-bold">Lễ hội Ẩm thực Đường phố TP.HCM thu hút đông đảo thực khách</h3>
+          <p class="card-text small text-muted">
+            Hơn 100 gian hàng giới thiệu các món đặc sản từ Bắc vào Nam ngay tại khu vực trung tâm Quận 1.
+          </p>
+          <a href="#" class="btn btn-outline-danger btn-sm mt-auto align-self-start">Đọc thêm</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tin 2 -->
+    <div class="col-12 col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="../t2.jpg" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Top quán cơm tấm ngon Sài Gòn">
+        <div class="card-body d-flex flex-column">
+          <div class="small text-muted mb-2">
+            <i class="bi bi-calendar3 me-1"></i>25/12/2026
+            <span class="badge bg-warning text-dark ms-2">Gợi ý</span>
+          </div>
+          <h3 class="h6 card-title fw-bold">Top 5 quán cơm tấm sườn bì chả lâu đời nhất Sài Gòn</h3>
+          <p class="card-text small text-muted">
+            Điểm danh những địa chỉ cơm tấm quen thuộc ở Quận 3 và Quận 5 được nhiều người dân yêu thích.
+          </p>
+          <a href="#" class="btn btn-outline-danger btn-sm mt-auto align-self-start">Đọc thêm</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tin 3 -->
+    <div class="col-12 col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="../t3.jpg" class="card-img-top" style="height: 200px; object-fit: cover;" alt="Văn hóa cà phê sữa đá">
+        <div class="card-body d-flex flex-column">
+          <div class="small text-muted mb-2">
+            <i class="bi bi-calendar3 me-1"></i>20/12/2026
+            <span class="badge bg-success ms-2">Văn hóa</span>
+          </div>
+          <h3 class="h6 card-title fw-bold">Nét độc đáo của văn hóa cà phê sữa đá buổi sáng ở TP.HCM</h3>
+          <p class="card-text small text-muted">
+            Từ những quán cà phê vợt lâu đời đến quán hiện đại, cà phê sữa đá vẫn là thức uống không thể thiếu.
+          </p>
+          <a href="#" class="btn btn-outline-danger btn-sm mt-auto align-self-start">Đọc thêm</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<button type="button" id="backToTopBtn" class="btn btn-danger" title="Quay lại đầu trang" aria-label="Quay lại đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+        <section id="ban-do" class="container mt-5 mb-4">
+  <div class="card shadow-sm border-0">
+    <div class="card-body p-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-5">
+          <h3 class="h5 fw-bold mb-2">
+            <i class="bi bi-geo-alt-fill text-danger me-1"></i>Bản đồ Ẩm Thực TP.HCM
+          </h3>
+          <p class="text-muted small mb-0">
+            Vị trí các khu vực ẩm thực nổi bật tại TP.HCM.
+          </p>
+        </div>
+
+        <div class="col-12 col-lg-7">
+          <div class="ratio ratio-16x9 rounded overflow-hidden border">
+            <!-- DÁN ĐOẠN <iframe ...></iframe> TỪ GOOGLE MAPS VÀO ĐÂY -->
+            <iframe
+              src="https://www.google.com/maps?q=Thanh+pho+Ho+Chi+Minh&output=embed"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Bản đồ TP.HCM">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <div class="container">
+        <footer id="lien-he" class="site-footer row row-cols-1 row-cols-sm-2 row-cols-md-4 py-5 my-5 border-top">
+            <div class="col mb-3">
+            
+                <a href="#trang-chu" class="logo footer-logo-wrap d-flex align-items-center gap-3 mb-3 text-decoration-none" aria-label="Ẩm Thực TP.HCM">
+                    <img src="../gemini-svg (1).svg" alt="Logo Ẩm Thực TP.HCM" class="logo-img footer-logo-img">
+                    <span class="fw-bold footer-brand-text">ẨM THỰC TP.HCM</span>
+                </a>
+                <p class="footer-copy small mb-0">&copy; 2026 Nguyễn Cửu Quốc</p>
+            </div>
+
+            <div class="col mb-3">
+                <h5 class="footer-title">Danh mục</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="index.html#mon-nuoc" class="nav-link p-0 footer-link">Món nước</a></li>
+                    <li class="nav-item mb-2"><a href="index.html#mon-com" class="nav-link p-0 footer-link">Món cơm</a></li>
+                    <li class="nav-item mb-2"><a href="index.html#mon-cuon" class="nav-link p-0 footer-link">Món cuốn</a></li>
+                    <li class="nav-item mb-2"><a href="index.html#an-sang" class="nav-link p-0 footer-link">Ăn sáng</a></li>
+                </ul>
+            </div>
+
+            <div class="col mb-3">
+                <h5 class="footer-title">Khám phá</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="index.html#trang-chu" class="nav-link p-0 footer-link">Trang chủ</a></li>
+                    <li class="nav-item mb-2"><a href="index.html#mon-an" class="nav-link p-0 footer-link">Món ngon</a></li>
+                    <li class="nav-item mb-2"><a href="douong.html" class="nav-link p-0 footer-link">Đồ uống</a></li>
+                    <li class="nav-item mb-2"><a href="timkiem.html" class="nav-link p-0 footer-link">Tìm kiếm</a></li>
+                </ul>
+            </div>
+
+            <div class="col mb-3">
+                <h5 class="footer-title">Hỗ trợ</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#lien-he" class="nav-link p-0 footer-link">Liên hệ</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 footer-link">Góp ý quán ngon</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 footer-link">Chính sách bảo mật</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 footer-link">Điều khoản sử dụng</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
